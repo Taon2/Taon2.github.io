@@ -55,13 +55,13 @@
     "screenshot": "screenshot.png",
     "publishType": "local",
     "publishPath": "@PROJECT_PATH@",
-    "mbrsiteDomain": "jjjsqxuck9",
+    "mbrsiteDomain": "c1gfbi7kgu",
     "usedWebp": false
   },
   "pages": {
     "index.html": {
       "settings": {
-        "meta_descr": "Christian Doughty, Software Developer",
+        "meta_descr": "Avery Doughty, Software Developer",
         "title": "Home",
         "order": "1"
       },
@@ -965,7 +965,7 @@
     },
     "poster.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's Poster Design project.",
+        "meta_descr": "Information on Avery Doughty's Poster Design project.",
         "title": "Poster Design Project",
         "order": "14"
       },
@@ -1626,7 +1626,7 @@
     },
     "portfolio.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's Portfolio Sitemap and Wireframes project.",
+        "meta_descr": "Information on Avery Doughty's Portfolio Sitemap and Wireframes project.",
         "title": "Portfolio Sitemap and Wireframes",
         "order": "13"
       },
@@ -2398,7 +2398,7 @@
     },
     "scrumanalysis.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's Scrum Analysis paper.",
+        "meta_descr": "Information on Avery Doughty's Scrum Analysis paper.",
         "title": "Scrum Analysis Paper",
         "order": "15"
       },
@@ -3086,7 +3086,7 @@
     },
     "skycadespawners.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeSpawners plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeSpawners plugin.",
         "title": "SkycadeSpawners",
         "order": "2"
       },
@@ -3871,7 +3871,7 @@
     },
     "skycademissions.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeMissions plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeMissions plugin.",
         "title": "SkycadeMissions",
         "order": "4"
       },
@@ -4669,7 +4669,7 @@
     },
     "skycadeauctionhouse.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeAuctionHouse plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeAuctionHouse plugin.",
         "title": "SkycadeAuctionHouse",
         "order": "5"
       },
@@ -5467,7 +5467,7 @@
     },
     "skycadecustomitems.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeCustomItems plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeCustomItems plugin.",
         "title": "SkycadeCustomItems",
         "order": "8"
       },
@@ -6291,7 +6291,7 @@
     },
     "skycadeenchants.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeEnchants plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeEnchants plugin.",
         "title": "SkycadeEnchants",
         "order": "6"
       },
@@ -7089,7 +7089,7 @@
     },
     "skycadekitpvp.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeKitPvP plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeKitPvP plugin.",
         "title": "SkycadeKitPvP",
         "order": "7"
       },
@@ -7926,7 +7926,7 @@
     },
     "skycadecore.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeCore plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeCore plugin.",
         "title": "SkycadeCore",
         "order": "3"
       },
@@ -8711,7 +8711,7 @@
     },
     "schedtool.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeCustomItems plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeCustomItems plugin.",
         "title": "Schedtool",
         "order": "10"
       },
@@ -9509,7 +9509,7 @@
     },
     "skycadechunkcollectors.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeCustomItems plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeCustomItems plugin.",
         "title": "SkycadeChunkCollectors",
         "order": "9"
       },
@@ -10307,7 +10307,7 @@
     },
     "stat.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeCustomItems plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeCustomItems plugin.",
         "title": "STAT",
         "order": "11"
       },
@@ -11131,7 +11131,7 @@
     },
     "page14.html": {
       "settings": {
-        "meta_descr": "Information on Christian Doughty's SkycadeCustomItems plugin.",
+        "meta_descr": "Information on Avery Doughty's SkycadeCustomItems plugin.",
         "title": "OLED Keyboard",
         "order": "12"
       },
